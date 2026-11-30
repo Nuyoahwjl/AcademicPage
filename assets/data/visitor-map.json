@@ -1,16 +1,23 @@
 {
   "siteId": "y2ne2xcsze",
   "source": "https://whos.amung.us/stats/data/?k=y2ne2xcsze&pins=old",
-  "fetchedAt": "2026-11-23T10:14:45.897Z",
+  "fetchedAt": "2026-11-30T10:58:54.437Z",
   "firstFetchedAt": "2026-11-21T14:22:28.792Z",
   "scope": "Distinct places accumulated from dashboard map snapshots; not verified all-time coverage.",
-  "locationCount": 73,
+  "locationCount": 82,
   "locations": [
     {
       "lat": 37.8,
       "lon": -122.4,
       "places": [
         "San Francisco, US"
+      ]
+    },
+    {
+      "lat": 37.7,
+      "lon": -122.2,
+      "places": [
+        "San Leandro (Davis Tract), US"
       ]
     },
     {
@@ -123,6 +130,13 @@
       "lon": -75.6,
       "places": [
         "New Castle, US"
+      ]
+    },
+    {
+      "lat": 6,
+      "lon": -75.4,
+      "places": [
+        "La Unión, CO"
       ]
     },
     {
@@ -308,6 +322,13 @@
       ]
     },
     {
+      "lat": 35.5,
+      "lon": 112.9,
+      "places": [
+        "Jincheng, CN"
+      ]
+    },
+    {
       "lat": 23.7,
       "lon": 113.1,
       "places": [
@@ -340,6 +361,13 @@
       "lon": 113.8,
       "places": [
         "Guancheng, CN"
+      ]
+    },
+    {
+      "lat": 22.5,
+      "lon": 114.1,
+      "places": [
+        "Huanggang (Futian Qu), CN"
       ]
     },
     {
@@ -435,6 +463,27 @@
       ]
     },
     {
+      "lat": 32.1,
+      "lon": 118.3,
+      "places": [
+        "Chuzhou (Quanjiao County), CN"
+      ]
+    },
+    {
+      "lat": 35.1,
+      "lon": 118.3,
+      "places": [
+        "Linyi, CN"
+      ]
+    },
+    {
+      "lat": 24.9,
+      "lon": 118.7,
+      "places": [
+        "Quanzhou, CN"
+      ]
+    },
+    {
       "lat": 26.1,
       "lon": 119.3,
       "places": [
@@ -449,10 +498,24 @@
       ]
     },
     {
+      "lat": 33.4,
+      "lon": 120.2,
+      "places": [
+        "Yancheng (Nan Yang Zhen), CN"
+      ]
+    },
+    {
       "lat": 31.5,
       "lon": 120.3,
       "places": [
         "Wuxi, CN"
+      ]
+    },
+    {
+      "lat": 30,
+      "lon": 120.6,
+      "places": [
+        "Shaoxing, CN"
       ]
     },
     {
