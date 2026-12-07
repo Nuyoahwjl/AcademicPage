@@ -1,10 +1,10 @@
 {
   "siteId": "y2ne2xcsze",
   "source": "https://whos.amung.us/stats/data/?k=y2ne2xcsze&pins=old",
-  "fetchedAt": "2026-11-30T10:58:54.437Z",
+  "fetchedAt": "2026-12-07T10:56:12.643Z",
   "firstFetchedAt": "2026-11-21T14:22:28.792Z",
   "scope": "Distinct places accumulated from dashboard map snapshots; not verified all-time coverage.",
-  "locationCount": 82,
+  "locationCount": 89,
   "locations": [
     {
       "lat": 37.8,
@@ -81,6 +81,13 @@
       "lon": -118.2,
       "places": [
         "Los Angeles, US"
+      ]
+    },
+    {
+      "lat": 51.1,
+      "lon": -114.1,
+      "places": [
+        "Calgary, CA"
       ]
     },
     {
@@ -165,6 +172,13 @@
       "lon": -3.5,
       "places": [
         "Exeter, GB"
+      ]
+    },
+    {
+      "lat": 52.5,
+      "lon": -1.9,
+      "places": [
+        "Birmingham, GB"
       ]
     },
     {
@@ -277,6 +291,13 @@
       "lon": 104.4,
       "places": [
         "Deyang, CN"
+      ]
+    },
+    {
+      "lat": 35,
+      "lon": 104.6,
+      "places": [
+        "Dingxi (Longxi County), CN"
       ]
     },
     {
@@ -449,6 +470,13 @@
       ]
     },
     {
+      "lat": 24.5,
+      "lon": 117.6,
+      "places": [
+        "Zhangzhou, CN"
+      ]
+    },
+    {
       "lat": 26.3,
       "lon": 117.6,
       "places": [
@@ -484,9 +512,24 @@
       ]
     },
     {
+      "lat": 32.1,
+      "lon": 118.8,
+      "places": [
+        "Nanjing, CN"
+      ]
+    },
+    {
+      "lat": 36.7,
+      "lon": 119.2,
+      "places": [
+        "Weifang, CN"
+      ]
+    },
+    {
       "lat": 26.1,
       "lon": 119.3,
       "places": [
+        "Fuzhou, CN",
         "Wenquan, CN"
       ]
     },
@@ -495,6 +538,13 @@
       "lon": 120.2,
       "places": [
         "Tainan, TW"
+      ]
+    },
+    {
+      "lat": 30.3,
+      "lon": 120.2,
+      "places": [
+        "Hangzhou, CN"
       ]
     },
     {
