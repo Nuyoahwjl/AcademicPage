@@ -1,11 +1,18 @@
 {
   "siteId": "y2ne2xcsze",
   "source": "https://whos.amung.us/stats/data/?k=y2ne2xcsze&pins=old",
-  "fetchedAt": "2026-12-07T10:56:12.643Z",
+  "fetchedAt": "2026-12-13T09:55:24.565Z",
   "firstFetchedAt": "2026-11-21T14:22:28.792Z",
   "scope": "Distinct places accumulated from dashboard map snapshots; not verified all-time coverage.",
-  "locationCount": 89,
+  "locationCount": 102,
   "locations": [
+    {
+      "lat": 45.5,
+      "lon": -122.7,
+      "places": [
+        "Portland, US"
+      ]
+    },
     {
       "lat": 37.8,
       "lon": -122.4,
@@ -84,6 +91,13 @@
       ]
     },
     {
+      "lat": 31.9,
+      "lon": -116.7,
+      "places": [
+        "El Sauzal de Rodríguez, MX"
+      ]
+    },
+    {
       "lat": 51.1,
       "lon": -114.1,
       "places": [
@@ -95,6 +109,13 @@
       "lon": -112,
       "places": [
         "Phoenix (Southbank), US"
+      ]
+    },
+    {
+      "lat": 39.7,
+      "lon": -105,
+      "places": [
+        "Denver (North Capitol Hill), US"
       ]
     },
     {
@@ -161,6 +182,13 @@
       ]
     },
     {
+      "lat": -34.4,
+      "lon": -58.7,
+      "places": [
+        "Santa Catalina - Dique Lujan, AR"
+      ]
+    },
+    {
       "lat": -34.8,
       "lon": -58.4,
       "places": [
@@ -183,6 +211,13 @@
     },
     {
       "lat": 51.5,
+      "lon": -0.3,
+      "places": [
+        "Brentford, GB"
+      ]
+    },
+    {
+      "lat": 51.5,
       "lon": -0.1,
       "places": [
         "London, GB"
@@ -193,6 +228,13 @@
       "lon": 4.6,
       "places": [
         "Haarlem, NL"
+      ]
+    },
+    {
+      "lat": 52.4,
+      "lon": 4.9,
+      "places": [
+        "Amsterdam, NL"
       ]
     },
     {
@@ -315,10 +357,24 @@
       ]
     },
     {
+      "lat": 27.7,
+      "lon": 106.9,
+      "places": [
+        "Zunyi, CN"
+      ]
+    },
+    {
       "lat": 26.3,
       "lon": 107.5,
       "places": [
         "Duyun, CN"
+      ]
+    },
+    {
+      "lat": 22.8,
+      "lon": 108.4,
+      "places": [
+        "Nanning, CN"
       ]
     },
     {
@@ -340,6 +396,13 @@
       "lon": 110.4,
       "places": [
         "Zhanjiang, CN"
+      ]
+    },
+    {
+      "lat": 21.9,
+      "lon": 112,
+      "places": [
+        "Yangjiang, CN"
       ]
     },
     {
@@ -457,6 +520,13 @@
     },
     {
       "lat": 36.7,
+      "lon": 117,
+      "places": [
+        "Jinan, CN"
+      ]
+    },
+    {
+      "lat": 36.7,
       "lon": 117.1,
       "places": [
         "Jinan, CN"
@@ -488,6 +558,13 @@
       "lon": 118.1,
       "places": [
         "Xiamen, CN"
+      ]
+    },
+    {
+      "lat": 36.8,
+      "lon": 118.1,
+      "places": [
+        "Zibo (Zhangdian Qu), CN"
       ]
     },
     {
@@ -569,6 +646,13 @@
       ]
     },
     {
+      "lat": 41.1,
+      "lon": 121.1,
+      "places": [
+        "Jinzhou, CN"
+      ]
+    },
+    {
       "lat": 28.4,
       "lon": 121.4,
       "places": [
@@ -622,6 +706,13 @@
       "lon": 151.2,
       "places": [
         "Alexandria, AU"
+      ]
+    },
+    {
+      "lat": -27.6,
+      "lon": 153.1,
+      "places": [
+        "Woodridge, AU"
       ]
     },
     {
