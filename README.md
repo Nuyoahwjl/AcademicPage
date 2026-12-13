@@ -37,6 +37,7 @@
                    |____________________________________|
 ```
 
+<!--
 ## Homepage visitor map
 
 The visible official widget still collects visits and links to the statistics
@@ -77,3 +78,4 @@ The schedule becomes active once the workflow is published on the default
 branch. GitHub schedules can be delayed, and public-repository schedules are
 disabled after 60 days without repository activity. Branch protection must allow
 the workflow's data commit; a rejected push fails the job without force-pushing.
+-->
