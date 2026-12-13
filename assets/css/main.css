@@ -132,6 +132,7 @@ a:focus-visible{outline-color:var(--global-link-color)}
 .news-logo[src$="yonsei.png"],.news-logo--sigops{height:18px}
 .news-logo--cvpr{vertical-align:-5px}
 .news-logo--scts{height:14px;vertical-align:-2px}
+.news-logo--slai{height:16px;max-width:100px;vertical-align:-3px}
 /* The AiC wordmark is dense, so it sits smaller than the other venue logos. */
 .news-logo--aicomp{height:12px;max-width:40px;vertical-align:-1px}
 [data-theme="dark"] .news-logo--aicomp{filter:brightness(1.8) saturate(1.05)}

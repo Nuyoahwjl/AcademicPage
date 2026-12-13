@@ -10,6 +10,10 @@ news:
     emoji: "❄️"
     text: >-
       I will attend <a class="news-link" href="https://winter.yonsei.ac.kr/"><img class="news-logo" src="images/icons/yonsei.png" alt="" aria-hidden="true">Winter Abroad at Yonsei (WAY)</a>.
+  - date: "2026-11-26"
+    emoji: "🎓"
+    text: >-
+      I attended the <a class="news-link" href="https://www.slai.edu.cn/"><img class="news-logo news-logo--slai news-logo--light" src="images/icons/slai.png" alt="" aria-hidden="true"><img class="news-logo news-logo--slai news-logo--dark" src="images/icons/slai-dark.png" alt="" aria-hidden="true">SLAI</a> Autumn Selection Camp.
   - date: "2026-11-01"
     emoji: "📜"
     text: >-
@@ -66,7 +70,7 @@ awards:
   - text: >-
       Merit Student of HUST (Sep 2024, Sep 2025, Sep 2026)
   - text: >-
-      National First Prize in the <a class="news-link" href="https://www.aicomp.cn/"><img class="news-logo news-logo--aicomp" src="images/icons/aicomp.png" alt="" aria-hidden="true">AICOMP Competition</a> (Dec 2025)
+      National First Prize in the <a class="news-link" href="https://www.aicomp.cn/"><img class="news-logo news-logo--aicomp" src="images/icons/aicomp.png" alt="" aria-hidden="true">AICOMP Competition</a> (Dec 2025, Dec 2026)
   - text: >-
       Outstanding Undergraduate of HUST for Academic Performance (Dec 2025)
   - text: >-
