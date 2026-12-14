@@ -1,10 +1,10 @@
 {
   "siteId": "y2ne2xcsze",
   "source": "https://whos.amung.us/stats/data/?k=y2ne2xcsze&pins=old",
-  "fetchedAt": "2026-12-13T09:55:24.565Z",
+  "fetchedAt": "2026-12-14T16:48:44.212Z",
   "firstFetchedAt": "2026-11-21T14:22:28.792Z",
   "scope": "Distinct places accumulated from dashboard map snapshots; not verified all-time coverage.",
-  "locationCount": 102,
+  "locationCount": 109,
   "locations": [
     {
       "lat": 45.5,
@@ -133,10 +133,31 @@
       ]
     },
     {
+      "lat": 41.3,
+      "lon": -95.9,
+      "places": [
+        "Council Bluffs, US"
+      ]
+    },
+    {
       "lat": 45.3,
       "lon": -92.4,
       "places": [
         "Amery, US"
+      ]
+    },
+    {
+      "lat": 42.3,
+      "lon": -83,
+      "places": [
+        "Detroit, US"
+      ]
+    },
+    {
+      "lat": 43.7,
+      "lon": -79.4,
+      "places": [
+        "Toronto, CA"
       ]
     },
     {
@@ -221,6 +242,13 @@
       "lon": -0.1,
       "places": [
         "London, GB"
+      ]
+    },
+    {
+      "lat": 50.7,
+      "lon": 3.2,
+      "places": [
+        "Roubaix, FR"
       ]
     },
     {
@@ -445,6 +473,13 @@
       "lon": 113.8,
       "places": [
         "Guancheng, CN"
+      ]
+    },
+    {
+      "lat": 22.4,
+      "lon": 114.1,
+      "places": [
+        "Tai Wo Hau, HK"
       ]
     },
     {
@@ -688,6 +723,13 @@
       ]
     },
     {
+      "lat": 37.4,
+      "lon": 127,
+      "places": [
+        "Anyang-si (Dongan-gu), KR"
+      ]
+    },
+    {
       "lat": 34.8,
       "lon": 135.5,
       "places": [
@@ -699,6 +741,13 @@
       "lon": 139.7,
       "places": [
         "Shibuya City, JP"
+      ]
+    },
+    {
+      "lat": -37.8,
+      "lon": 145,
+      "places": [
+        "Melbourne, AU"
       ]
     },
     {
